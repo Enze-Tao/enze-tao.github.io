@@ -211,7 +211,9 @@ h4 { margin: 0; font: 600 1rem/1.45 var(--sans); }
   font: 600 0.75rem/1.5 var(--mono);
   letter-spacing: 0.02em;
   white-space: nowrap;
+  text-align: center;
 }
+.badge-tag { display: block; font-weight: 700; }
 .pub-title { margin: 0; font: 500 1.125rem/1.4 var(--serif); text-wrap: balance; }
 .pub-title a { color: var(--fg); text-decoration: none; transition: color 0.2s; }
 .pub-title a:hover { color: var(--accent); }
